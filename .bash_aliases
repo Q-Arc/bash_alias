@@ -9,6 +9,6 @@ alias mv='mv -iv'
 alias mkdir='mkdir -pv'
 alias rmbin='/usr/bin/rm -iv'
 alias ..='cd ..'
-alias frup='fresh --cmd update'
+alias v='code .'
 alias tf='tldr "$(tldr --list | fzf --preview '\''tldr {}'\'')" '
-
+alias frup='fresh --cmd update'
